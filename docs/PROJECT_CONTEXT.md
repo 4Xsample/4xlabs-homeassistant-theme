@@ -2,7 +2,7 @@
 
 ## Objectiu
 
-Tema natiu 4Xlabs per a Home Assistant, fàcil d’instal·lar i retirar. Base visual: identitat v0.1, revisió `06f0e3b`. Es prepara un repositori GitLab; l’operador gestionarà el mirror públic de GitHub.
+Tema natiu 4Xlabs per a Home Assistant, fàcil d’instal·lar i retirar. Base visual: identitat v0.1, revisió `06f0e3b`. El repositori origen està publicat al GitLab de l’operador; l’operador gestionarà el mirror públic de GitHub.
 
 ## Estat
 
