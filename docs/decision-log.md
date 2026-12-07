@@ -20,3 +20,10 @@
 - **Estat:** adoptada.
 - **Decisió:** documentar la maqueta com a tal i no publicar captures de dades personals ni declarar compatible una interfície que encara no s’ha revisat en viu.
 - **Conseqüències:** la versió continua `-dev` fins a la prova a Home Assistant.
+
+## Estats actius de llum i escalfament en fòsfor verd
+
+- **Estat:** adoptada.
+- **Context:** en la prova real sobre Home Assistant, l’ambre `#E1BD75` a baixa opacitat sobre `#0C1D10` produeix un marró oliva a les barres de llum (`big-slider-card`) i a l’arc i halo del termòstat natiu; sense `disabled-color`, la pista inactiva del termòstat es mostrava en gris.
+- **Decisió:** assignar `#8CF486` a `state-light-active-color` i `state-climate-heat-color`, reservar l’ambre `#E1BD75` per a avisos i focus, i definir `disabled-color` amb `#648A69`.
+- **Conseqüències:** coherència cromàtica sobre fons fosc mantenint el tema 100% natiu sense `card-mod`; les icones enceses sense color RGB/CCT propi també passen a verd, i les bombetes que informen color propi poden mantenir el seu tint en targetes que el prioritzen.
