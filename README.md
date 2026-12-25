@@ -1,6 +1,6 @@
 # 4Xlabs — Tema de fòsfor verd per a Home Assistant
 
-Un tema natiu per donar coherència visual a Home Assistant amb la identitat de 4Xlabs: llenç verd gairebé negre, lectura en verd pàl·lid, accents de fòsfor i marcs fins. No necessita cb-lcars, card-mod ni JavaScript.
+Un paquet de temes natius per donar coherència visual a Home Assistant amb la identitat de 4Xlabs: tema base de fòsfor verd, variant **Monochrome Cyberpunk** (fòsfor fosc i paper tèrmic clar B/N) i variant **Monochrome OLED**, amb tokens semàntics `--mc-*` llestos per al paquet germà de targetes personalitzades. No necessita cb-lcars, card-mod ni JavaScript.
 
 ![Maqueta del tema amb dades fictícies, no una captura de Home Assistant](docs/screenshots/01-theme-preview.png)
 
@@ -9,8 +9,8 @@ La primera versió implementa una variant fosca amb variables de tema. S’han v
 ## Estat del projecte
 
 - **Maduresa:** prova de concepte.
-- **Versió interna:** `0.1.0-dev`.
-- **Funciona:** paquet de tema natiu, format de repositori HACS, validador executable i previsualització sense xarxa.
+- **Versió interna:** `0.2.0-dev`.
+- **Funciona:** tres temes natius (quatre modes) a `themes/forxlabs.yaml`, tokens `--mc-*`, format de repositori HACS, validador executable amb comprovació de contrast i previsualització sense xarxa.
 - **Pendent:** instal·lació i repàs visual a Home Assistant; mirror públic de GitHub per al Marketplace; variants futures segons ús.
 
 ## Instal·lació i execució ràpida

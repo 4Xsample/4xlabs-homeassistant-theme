@@ -27,3 +27,11 @@
 - **Context:** en la prova real sobre Home Assistant, l’ambre `#E1BD75` a baixa opacitat sobre `#0C1D10` produeix un marró oliva a les barres de llum (`big-slider-card`) i a l’arc i halo del termòstat natiu; sense `disabled-color`, la pista inactiva del termòstat es mostrava en gris.
 - **Decisió:** assignar `#8CF486` a `state-light-active-color` i `state-climate-heat-color`, reservar l’ambre `#E1BD75` per a avisos i focus, i definir `disabled-color` amb `#648A69`.
 - **Conseqüències:** coherència cromàtica sobre fons fosc mantenint el tema 100% natiu sense `card-mod`; les icones enceses sense color RGB/CCT propi també passen a verd, i les bombetes que informen color propi poden mantenir el seu tint en targetes que el prioritzen.
+
+## Variant Monochrome Cyberpunk i tokens `mc-*` sense `card-mod`
+
+- **Estat:** adoptada.
+- **Context:** es vol donar suport a la nova variant visual Monochrome Cyberpunk (`4xlabs-visual-identity`, revisió `b6c7eb6`) i a un paquet germà de targetes personalitzades (`4xlabs-ha-monochrome-cards`) amb suport per a mode fòsfor verd, paper tèrmic clar (e-ink) i OLED fosc.
+- **Opcions:** afegir `card-mod-theme` al tema per retallar targetes natives, o mantenir el tema 100% natiu exposant tokens CSS `--mc-*` i delegar xamflans/SVG/hex a les targetes personalitzades.
+- **Decisió:** incorporar els temes `4Xlabs Monochrome Cyberpunk` (modes fosc i clar) i `4Xlabs Monochrome OLED` dins `themes/forxlabs.yaml`, i exposar tokens `mc-ink`, `mc-paper`, `mc-ink-inverted`, `mc-rule`, `mc-ghost`, `mc-faint` i `mc-chamfer-*` a tots tres temes sense introduir `card-mod` ni JS.
+- **Conseqüències:** el tema segueix sent 100% natiu, lleuger i compatible amb HACS sense dependències; les targetes personalitzades hereten automàticament la paleta monocroma activa en canviar entre fòsfor verd, paper tèrmic B/N o OLED.

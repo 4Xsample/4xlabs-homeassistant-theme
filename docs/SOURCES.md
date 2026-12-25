@@ -1,6 +1,6 @@
 # Fonts
 
-- **Identitat visual 4Xlabs**, revisió `06f0e3b`, `docs/reference/visual-identity.md`: paleta, degradats, funció del verd, tipografia, geometria i criteris sense CRT. Font local del projecte de referència; no s’hi copien captures ni dades privades.
+- **Identitat visual 4Xlabs**, revisió `b6c7eb6`, `docs/reference/visual-identity.md` i `docs/reference/monochrome-cyberpunk.md`: paleta base, degradats, tipografia, geometria i especificació de la variant Monochrome Cyberpunk (tokens `mc-*`, radi `0px`, modes fòsfor verd, tèrmic B/N i OLED). Font local del projecte de referència; no s’hi copien captures ni dades privades.
 - [Frontend Home Assistant](https://www.home-assistant.io/integrations/frontend/): format YAML, modes, variables documentades, recàrrega i límits de compatibilitat.
 - [Variables de color](https://github.com/home-assistant/frontend/blob/dev/src/resources/theme/color/color.globals.ts), [tipografia](https://github.com/home-assistant/frontend/blob/dev/src/resources/theme/typography.globals.ts) i [ha-card](https://github.com/home-assistant/frontend/blob/dev/src/components/ha-card.ts): noms de variables consultats al codi upstream. Una comprovació contra `dev` no certifica el runtime instal·lat.
 - [HACS Themes](https://www.hacs.xyz/docs/publish/theme/): un fitxer de tema sota `themes/`.
