@@ -10,4 +10,8 @@ YAML i manifest creats. Hi ha proves de format, resolució de referències local
 
 ## Acceptació pendent
 
-Instal·lar pel mirror al Marketplace, aplicar al perfil, revisar teclat, contrast real, mòbil i targetes representatives. Desinstal·lar i verificar retorn al tema anterior. No afirmar que una targeta amb CSS propi seguirà el tema global.
+Revisar contrast renderitzat, teclat, mòbil i targetes representatives amb les noves variants `v0.2.0` (`4Xlabs Monochrome Cyberpunk` fosc/clar i `4Xlabs Monochrome OLED`). No afirmar que una targeta amb CSS propi seguirà el tema global.
+
+## Exploracions futures
+
+- **Via soft de variables CSS per a controls (`0px`):** explorar l’addició de variables natives de forma (`--ha-border-radius-sm/md/lg/pill`, `--control-border-radius`, `--mdc-shape-small/medium`, `--chip-border-radius`) als temes `4Xlabs Monochrome Cyberpunk` i `4Xlabs Monochrome OLED` per quadrar botons i xips sense introduir `card-mod` ni injecció sobre el Shadow DOM de targetes de tercers.
