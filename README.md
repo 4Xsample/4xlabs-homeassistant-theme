@@ -9,7 +9,7 @@ La primera versió implementa una variant fosca amb variables de tema. S’han v
 ## Estat del projecte
 
 - **Maduresa:** prova de concepte.
-- **Versió interna:** `0.2.0-dev`.
+- **Versió interna:** `0.2.0`.
 - **Funciona:** tres temes natius (quatre modes) a `themes/forxlabs.yaml`, tokens `--mc-*`, format de repositori HACS, validador executable amb comprovació de contrast i previsualització sense xarxa.
 - **Pendent:** instal·lació i repàs visual a Home Assistant; mirror públic de GitHub per al Marketplace; variants futures segons ús.
 
